@@ -33,7 +33,7 @@
     "titulo": "Navio petroleiro com 7.000 toneladas de gasóleo naufraga ao largo de Ibiza, um dos tripulantes morreu",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORUZCTkJaS0VIS09ocThYM1ZfcjcyUlQzTE1TclRUTFNheExnVElzSFRIZnJ1LXhMcU9RQ19Yb0kta2ZFS3hhNm9GTURYajRGc0VNVmxkbWQtbzRXTmJoYlBoTV9QNFVoWFBXWG9LbzlBamhQeFduN0NCQ2d6UnctMWFHNGZlYUp4ekg0N1p5ZnZPQ2NCbEFfMHctTllfQnEyY2t2aERCT214OWZOc0NGaHppS3dBRzgyd1VQOE55ZC1iSEk?oc=5",
     "data": "26/11/2026",
-    "fonte": "Euronews",
+    "fonte": "Euronews.com",
     "risco_pontuacao": 0,
     "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
     "entidades": [],
@@ -50,10 +50,10 @@
     "recomendacao": "Revisão manual necessária"
   },
   {
-    "titulo": "Acidente: Cruzeiro tomba após colisão nos EUA; 32 feridos",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOXlyZzM4MlhuWXlYTlFhOENUOUNnZlhUU1MtTGdYYk5kS3hLd3JSZk9aZkJmbkc1WmNYam83MTNUWjByMDFtdVZPSmU1R19vNlpRTi1rUnRrbmpzTzRSWHVLVklvcTlXT0pMelM3dmY2ZzA3cXdFd3ZOYWE2OGVRM2JxWGN5a0ZLVUl6eUpZTFQxTU1DOXRwV3lHYVM5MTQ?oc=5",
+    "titulo": "VÍDEO: cruzeiro de luxo tomba após colisão com petroleiro nos EUA; 130 pessoas são resgatadas",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQldjUHpVODRqU2V2XzY5WVA1a3U4Q2FoSzNIWGx3aVBSWkVoUnBucEtSNk9SV0tFWHc4VFVOblRxSkFLd2FiZFhMMzhmQ1h2ZHo3RjJlVlg3ajNIMlEwbmRxV1hhNzdhcTlOS0JzSmtYeWItbVJqZlg4UVFhOEV4SHZKRlJLQVlweFpOMzhGWlY1OWtaNVJN0gGmAUFVX3lxTE5QU2dsUXhWbVZ1c0tNVm4yLXM2b0d1Y3MtVXNyb25ubXV3LUlNUmwta243d3htRUJlYW50UG9qRTB0c1oyc3R2SGxNZF96c3FWNU9TSW5GUnc2UE5rdnpBQTFxUHBWX3pYNTNTQjlKVkZYbDBuWkJXWmJlZGNYWFhfcEwycGJjX0I1RTdTZ2ZwTS00SThEZWZYTWstMnJsUGtXTzBITkE?oc=5",
     "data": "14/11/2026",
-    "fonte": "Portal Terra da Luz",
+    "fonte": "G1",
     "risco_pontuacao": 0,
     "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
     "entidades": [],
@@ -70,10 +70,30 @@
     "recomendacao": "Revisão manual necessária"
   },
   {
-    "titulo": "VÍDEO: Navio petroleiro colide com cruzeiro nos Estados Unidos e deixa 32 feridos",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNN3hZZFpfOVJyYUpHS01PZThLWUVpVWJBekVzMFVhWTNuWTlYRU1Sb3JycVBxV2hHRU02bmo3cEZhQ3RiMkQ2V3k0eENpSWFkTllZTlFmR04xRUtRV1ZBNWJ3OENZMnIydEtreS1rd1RzSEZ3cjc5WndQY0ZJTkRESi1pWDFiNzlRZExPbFdvalB0aUVCUVgxc0tDa0NfS0FLY3R4X1VTMWdQQjJ1cF8wVGZRQnFDUmVWOWxjUVVOVdIBxAFBVV95cUxQUnpLV2ZJZzZJd0o5enR6SzJrOGlTTWlVcWJrSV9xQ282SXM5eF9FUzMxTHlDLTlvNEdja3BKTDZwTjU3cURad3NIZ0lLY3lZRVhLWmpqaUQxR0hqdlF5VTNPTWtpYUdpNVU4Q3h3Um9feDhxU0tTVWVoVjF0VjBlUUlzeENxa3pYUlpBSHU4bnlvbGtTRktkcUtfNmJUWXZQNEloSHBSNlZHQWR6OW1qczVKUkxOZlY1Uy1PTUVRaXh6WGcx?oc=5",
+    "titulo": "Acidente: Cruzeiro tomba após colisão nos EUA; 32 feridos",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOXlyZzM4MlhuWXlYTlFhOENUOUNnZlhUU1MtTGdYYk5kS3hLd3JSZk9aZkJmbkc1WmNYam83MTNUWjByMDFtdVZPSmU1R19vNlpRTi1rUnRrbmpzTzRSWHVLVklvcTlXT0pMelM3dmY2ZzA3cXdFd3ZOYWE2OGVRM2JxWGN5a0ZLVUl6eUpZTFQxTU1DOXRwV3lHYVM5MTQ?oc=5",
     "data": "14/11/2026",
-    "fonte": "Ponta Negra News",
+    "fonte": "Portal Terra da Luz",
+    "risco_pontuacao": 0,
+    "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
+    "entidades": [],
+    "recomendacao": "Revisão manual necessária"
+  },
+  {
+    "titulo": "Petroleiro atinge mina naval em Ormuz e tripulação desaparece após incêndio",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZEtuejhGMkNmdE5VWF9YcGtYTm1HRm5CRVRuTXRXdzRGNktPTlhZVVMtenZFcEdqdWF0QVNUY3FLbkFOZjRraUZpRmFraHF2N09JdFpPY3JiQ01JQW55dEFQNi1LN3E1dUZvclJCcHQwWFh3LUl6WllUcVhlYzBXdHNLRWVuV1ZNYWtxWG9BdERRdElnZlpfMDFUalFteXIzLVNaS2dDMlpzQQ?oc=5",
+    "data": "17/11/2026",
+    "fonte": "Jovem Pan",
+    "risco_pontuacao": 0,
+    "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
+    "entidades": [],
+    "recomendacao": "Revisão manual necessária"
+  },
+  {
+    "titulo": "🚨 Um tripulante morreu e outros 16 foram resgatados após um navio cargueiro virar na madrugada desta quinta-feira (26), a cerca de 40 quilômetros de Ibiza, na Espanha. O navio Med Emre, de bandeira de Malta, transportava até 7 mil toneladas de gasóleo",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6Vkh2X0VuZ2k4MnV5YnZrdjNGMkdNY1M1dkVWcFROcmdXVU9CWXBUUC1wMWpva3FOXzdRRnhRWGdYV20xeTdUNkUtelBJR1Bsa0RiMzhB?oc=5",
+    "data": "26/11/2026",
+    "fonte": "Instagram",
     "risco_pontuacao": 0,
     "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
     "entidades": [],
@@ -110,20 +130,20 @@
     "recomendacao": "Revisão manual necessária"
   },
   {
-    "titulo": "VÍDEO: Cruzeiro de luxo tomba após colisão com navio-tanque nos EUA",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNEJCRThTV1FsdmNrZi1VTm5fYXVrWEZTT3ZDTURGdmtzOERMbVRXMkJxeE1sUWw5RUdIVmVGZ3JGZEROeWlCR2l0dk5xb1I5dTlfd2VOZjNRTlFvZGZCdjhfREdsVG11SS1Pa0w1M2VoUmZQZGd5enVBNXA5OFF5a281a2hOWURGOURoM1Rhem9ydUVwYVZsaTFwdm5UUFlF?oc=5",
-    "data": "14/11/2026",
-    "fonte": "VEJA",
+    "titulo": "Dois navios colidiram em um porto canadense e provocaram uma explosão que devastou parte de uma cidade em 1917",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVEtnaEMtaG5yeVplOXRvM0lmektzNkVnRjFMRmJZRTZxYTNSekVVOENscGktMkEwcy1LdE5UR0NwNDJOZklNSHZKWmgzUEJIanMtc1NRcGdtZTdkY01SaWtEU1paRUpIR0dpTC1oM2h2SURjWmRRMDFYMEx1Z2o0U2lVU0dlRlNjbl9XcmxEYkZaS3B1TWJRS0FMN2t4TUtpQWRXd2dPb3J0ZHUwYXJV?oc=5",
+    "data": "01/12/2026",
+    "fonte": "Correio Braziliense",
     "risco_pontuacao": 0,
     "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
     "entidades": [],
     "recomendacao": "Revisão manual necessária"
   },
   {
-    "titulo": "Dois navios colidiram em um porto canadense e provocaram uma explosão que devastou parte de uma cidade em 1917",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVEtnaEMtaG5yeVplOXRvM0lmektzNkVnRjFMRmJZRTZxYTNSekVVOENscGktMkEwcy1LdE5UR0NwNDJOZklNSHZKWmgzUEJIanMtc1NRcGdtZTdkY01SaWtEU1paRUpIR0dpTC1oM2h2SURjWmRRMDFYMEx1Z2o0U2lVU0dlRlNjbl9XcmxEYkZaS3B1TWJRS0FMN2t4TUtpQWRXd2dPb3J0ZHUwYXJV?oc=5",
-    "data": "01/12/2026",
-    "fonte": "Correio Braziliense",
+    "titulo": "VÍDEO: Cruzeiro de luxo tomba após colisão com navio-tanque nos EUA",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNEJCRThTV1FsdmNrZi1VTm5fYXVrWEZTT3ZDTURGdmtzOERMbVRXMkJxeE1sUWw5RUdIVmVGZ3JGZEROeWlCR2l0dk5xb1I5dTlfd2VOZjNRTlFvZGZCdjhfREdsVG11SS1Pa0w1M2VoUmZQZGd5enVBNXA5OFF5a281a2hOWURGOURoM1Rhem9ydUVwYVZsaTFwdm5UUFlF?oc=5",
+    "data": "14/11/2026",
+    "fonte": "VEJA",
     "risco_pontuacao": 0,
     "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
     "entidades": [],
@@ -140,20 +160,20 @@
     "recomendacao": "Revisão manual necessária"
   },
   {
-    "titulo": "Um navio de cruzeiro da companhia TUI Cruises colidiu com dois navios cargueiros enquanto deixava o porto de Bremerhaven, no norte da Alemanha, no domingo (25). O acidente aconteceu em meio a ventos fortes, durante a manobra de saída, e danificou",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83YWJQQ2Q1Tkxxc2pHdWs0bmRVUW5OaGRxVFZBeEtFQUR0b1pEOVFpWUpLWEtLaXpINC0wbzQ2ekRhRk9rU25Vd281WnRPcjVrU21MQkZ3?oc=5",
-    "data": "26/10/2026",
-    "fonte": "Instagram",
+    "titulo": "Colisão com navio petroleiro no Mississippi deixa barco turístico parcialmente submerso",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeGVkY1VIMkE2VVJyRnZtalpobmlWV2JQeFBEVTNPRXJSRGZzeHgwR0xGRE1UX2JnNkt4OGhXQjJmcW5Wc3lDYTk4V1A4RkYxMW1aeUxCUWV2NjlxaXpCNDNTQ3NPbG1SVnF3WEJ2cTJ5UkdldUdYRUdLQ3Nvd3l3MVBjWXREYTkxWERrbzRkX0dXcmRRd0dscFl6aXEyeGhWQ0dIM3UwRlVhVDRVX1FNTDY2TVMtX0lhQ0treG5MVWdMLWZFZzJwOHNCaGd0dlg1NHRKcXd1bEZveVk?oc=5",
+    "data": "13/11/2026",
+    "fonte": "Rádio Metrópole",
     "risco_pontuacao": 0,
     "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
     "entidades": [],
     "recomendacao": "Revisão manual necessária"
   },
   {
-    "titulo": "Investigação aponta falha na direção antes de colisão de navios nos EUA",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNFByTmtFU3Rtc1cyckJHS01xamVMOVQ5dGNicGFjM2FtMG9SY1REd2tqRmhGM01SVXE1T0FaRldGTFFRbTEwM2pUblF3VERFMmMwVWpma0NiemM2cUF5WlpCYkIzWWJlb0s1bW5wdHplVXVlSFpobDdBVUxzV0VsRmsxNWx1bnpPS1FDdDlCd0lwbVZMV0pxUWJTNUxobVlPQWRvdHZQUFVqUUVyN0VJaFZLOG5ucElJR0xJbldPNE5Kb0F1STZQNm8tMlh0N2M?oc=5",
-    "data": "16/11/2026",
-    "fonte": "UOL Notícias",
+    "titulo": "Um navio de cruzeiro da companhia TUI Cruises colidiu com dois navios cargueiros enquanto deixava o porto de Bremerhaven, no norte da Alemanha, no domingo (25). O acidente aconteceu em meio a ventos fortes, durante a manobra de saída, e danificou",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83YWJQQ2Q1Tkxxc2pHdWs0bmRVUW5OaGRxVFZBeEtFQUR0b1pEOVFpWUpLWEtLaXpINC0wbzQ2ekRhRk9rU25Vd281WnRPcjVrU21MQkZ3?oc=5",
+    "data": "26/10/2026",
+    "fonte": "Instagram",
     "risco_pontuacao": 0,
     "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
     "entidades": [],
@@ -180,6 +200,16 @@
     "recomendacao": "Revisão manual necessária"
   },
   {
+    "titulo": "Óleo do MSC Giulia cai no Rio Itajaí-Açu no porto",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQklFWEJIQ3h2enRGNm9FSS01YVpmMHh2VmJaOU40X0JKUGV5MkM4YVRKQW1aRWxqZWtveXRjRkQyamVNOWhmcFVHYTNmN0hhM0tmdWFCVW14SklhMnRMTDVNOXVzM01CVFVKbVhpODlsNDJ0SGx3dnhtYTh6dFZZY0ZfajhuYnRHYVRQM05qNA?oc=5",
+    "data": "01/11/2026",
+    "fonte": "Naval Porto Estaleiro",
+    "risco_pontuacao": 0,
+    "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
+    "entidades": [],
+    "recomendacao": "Revisão manual necessária"
+  },
+  {
     "titulo": "Navio de carga que ia para a Rússia é atingido por drones; Finlândia reforça medidas",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT0VZT3Rmd3Z4eXlSOWRvVFBCNUplVFdKcndFREoyYmtlVzZaNmZ4UGpIaFNvVllGVVZYaU1pZ0RyVTJweFVPd1FnbldLT3cxMDBZZzUzVTNrWDRMNlBjS0JOVHV2Z25EQXBJMy1KTWFrWU1INUVSeEs1UjV6c3ZGN1NoU0NkZGV0dWQtdloxS1Y0cjJkV1piSGpWenhrQ3NhU3RwNV92VHRrT3F3cUdkV0Z0Qno1dXR5SDVz0gHAAUFVX3lxTFBBODQ5QUYtXzBQRGY5eUJ2dmd0TnFlT2RBNnF1elkxUVUxQ280WXhpRHpWNndVNWhESFFuRjhaSFZTVG12U1o2RFBMZU9WN05CX1drTmNCMG5HUVV6YWo2X2RwY2JjaV9KNmtYZ2hJT0xCZFZjUklGaUYyaWt0OUI0M2poLS1kZUs4MUZfb1RXamxsV0l4aUVIOGZTMGNENno3QTU4UldRTUNsd25vLWFWbk1TT3pTSWpKYUpiSWU0Rg?oc=5",
     "data": "21/11/2026",
@@ -190,10 +220,10 @@
     "recomendacao": "Revisão manual necessária"
   },
   {
-    "titulo": "Incêndio atinge porta-contêineres Espírito Santo Express em viagem para Santos",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ3gyNVhqZXI1ZkQteEZEdkdTSVZ0VWNMMEtfQkJZMGV5akt3SVdVdWthSWl3c2gyY0ZRcVBnaDhoVi02ajNPSGc4YWtZVVQzd01nLWl4S2huOFE2Qm51NWstcDZTeVItTGVfa0l2YXRxXzRfd2VSUWlaYlhnVVJ0NVNXdTlOYl9MNW1OUHFIN2dJVHFXd1N3eEJJZ0REbmZpQk1oU2V3NDJfRjB2eVpVOXcyaHpTQThtRUE?oc=5",
-    "data": "18/10/2026",
-    "fonte": "Jornal Portuário",
+    "titulo": "Incêndio deixa navio que trazia cargas à deriva no litoral do Brasil",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcUJHcTFtakJqSk4wOUwyN1hhcmozVGI2RlZYNHVPRXVZdjRfZHdRVUR5dElZMzhVcGRUWjRPeUFTa0c2RnVYazhUTnRXTHpZVEV3X0V1VkZtMnhyVmRFQVVQVjB4VHZLUUg4dGJIbVI1Q1B1MWk3WDFhXzByTFRYMmJ0Vkt6RzQ5UWF3RTRrS1dCcFRQNzV6Nk9WUm56R1QtSFZsRUh6bVpyT2F0NEc5TGNfVkxELU4wZmVKMlpLS1ZWMzJKMWdr?oc=5",
+    "data": "21/10/2026",
+    "fonte": "UOL Economia",
     "risco_pontuacao": 0,
     "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
     "entidades": [],
@@ -300,26 +330,6 @@
     "recomendacao": "Revisão manual necessária"
   },
   {
-    "titulo": "Porto de Suape supera mil toneladas de biobunker fornecidas em três dias",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYy1tcHE5YmtmTVdLbTVod1VEajU3ZUtfeUhfN2ZpNnhFVVhlX282RXp5Ukcybm5aTks1eldoZXVjcEhIWkpEbkVJVUxwR2NsbVhWMGVMSkpOYVJJRTRRZ3ZkMS02R1Z2SjVLU0pPeDFrbHBqdVE2X2lsNHVxZWl2a2JoSGFIUi1kOTNUYktoZGYxNEtZSWNGN3FvNnYwMjhUQ3hOMUlDbzY5ejZ6STZ3Um5FUk9hR3lfdmNoV1FYTllVZUQ3Ym1Dd3ZWd2hvUQ?oc=5",
-    "data": "26/11/2026",
-    "fonte": "Portos e Navios",
-    "risco_pontuacao": 0,
-    "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
-    "entidades": [],
-    "recomendacao": "Revisão manual necessária"
-  },
-  {
-    "titulo": "Ações na Justiça Federal questionam atos da Antaq e licenciamento de Porto de Suape",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT1J1dFF3ZWZJdWdpTVRKRFJtc2lFWk5YVHJzc0dmVHVaUjN4VHloMXV0Tm5lbmJ2MmxsVmNrWG1XMFFmOHFGdHlnblhHeDJZSk1DT0RNampWaVJBN1FOM2lLZ2hrQzdpZkdSTDBwTFNTSHkzb3NaN1pMb3RyV1pWNnZ6WFEwUEJ6Tlh6QXg4UjNUQzUyWEZqQldzaHB6dXpTUlpyZGpXaTNvT2RwNlE?oc=5",
-    "data": "27/11/2026",
-    "fonte": "Consultor Jurídico",
-    "risco_pontuacao": 0,
-    "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
-    "entidades": [],
-    "recomendacao": "Revisão manual necessária"
-  },
-  {
     "titulo": "Porto de Santos estabelece novas normas para o abastecimento de navios com etanol",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNlJGOTZBbnlfUjlxek1xZWZ6NTN3S0lEeFprSUtOQ013bzhDOXhJY3hlNFBiaVBQOGNyRU1ZQTI4ZU1TcERZbS1sV1hlbUxWbEdpdEItVkRoakRNQnhFMFRsaG9wVmJkNmxCMGNwNW5KUlYzN3lFWjQ5WkNSM21tcG92RUZEY1JIV3JNaXQ3QUlaZlEzeGItR08ybkZxSWx3T2FMbDZSZ0tTLUhR?oc=5",
     "data": "14/12/2026",
@@ -360,6 +370,16 @@
     "recomendacao": "Revisão manual necessária"
   },
   {
+    "titulo": "Rio Grande deve ter porto e estaleiro movimentados em 2027",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcDJHMmUzZmI5RUJKTHJpYjVGTWpQVTdON1dURjY5Y3FPeUpxVXo5dVBlRGZ6akZvb3ZDaGt4WkRRYVdKUHowOEhpUFZaZkZueTF2aUFnOWVkYWNROE9mZllGbmRNLW9ZX19lMTBwWUgzMnJ1eThpVTJvajlkOHFlaG9lajFrcS1hcU5PVHA2cTN4eXA3QjJIdDRvTWFYcVJraS1pYnpHcUFld3h2SWljX0x3RWZ3Q1hkNXFWSnZUclhTWms1dlJkS3owRjc5Zzl6?oc=5",
+    "data": "16/12/2026",
+    "fonte": "Jornal do Comércio",
+    "risco_pontuacao": 0,
+    "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
+    "entidades": [],
+    "recomendacao": "Revisão manual necessária"
+  },
+  {
     "titulo": "Porto do Rio Grande tem terceiro melhor resultado da década em movimentação de cargas",
     "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOb3pxR1ZKT0o3MHBtb2hMQ3dEdTBUTDhpZ3JnelRMSVZpWUJ3WHh1SjlMNC1nRzZjb0FBZ3hUaE5wUnEtY2VVTTdJemtjNHozLXk5YjREZjVTMEY5Q0dtV2FpQjB0QVlmUFgzbGpJSmRVWmFVNXZoTFd5Q0dEdzFrLUJPZlVzVk1BRW9CdkpITDVRWUdVeHNMeUpNY2R6MVdZSGl0b3NzcEN4dlhDOHY2OC1EOW94cHA2WnBLanNSZzN2Vmx1OVZDZ1p0elJxTWpXNTEyRE1FVUY5UFRCUHJSNjhHRFBzMHA4cTZUS3NIcV9XLUk0Z0V1alV5aXVnTXNfYUlXOVN2WnZ0U09TZ0Fz?oc=5",
     "data": "30/11/2026",
@@ -374,6 +394,16 @@
     "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPSDFaT1pqM0w5M0xPWmZUcGFxLUtKRzNyMXp1VmxmZlJpdVQ0cWpnMUZ3eU9IajhrbHUzQ2g1LXRwNWtyODgtWlNEQUlZYXpTOC0zb0lMeTl4SkhmNlVLb3FOVzdjSjY5cUJaUzdkZDhWSVhTcHpoM2ZiR3E5ZXcyd1p1eEdNSUN5WXpQQmdBaUhLMERjT3N3bnJ5S1VNWjJLUzI4cFRQTEZSY2FEcVROYlVCZ3VFQ0xibnhEZ2IxRFBnR09adVZ3MVBUN0FxNUk0VjQ4T3M3S0cyajNBdElMa0F1Nkd6dnotUHVxcktTdXlmaXR6b0ZULTA3LS15N0NXNGp0Yk83V1VfSXhQQlk4Q2NDYnFqUQ?oc=5",
     "data": "03/12/2026",
     "fonte": "GZH",
+    "risco_pontuacao": 0,
+    "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
+    "entidades": [],
+    "recomendacao": "Revisão manual necessária"
+  },
+  {
+    "titulo": "Posse na Capitania dos Portos",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tdmlOdTJXLUxLQkJsdTRwNEtYdVU5alRSMkdjU2NrZXNrNmFsYkVMWGFIUmswNW5yMFp4UDJiWjlPcjdZWGFrTmtHOGIxaVhrMDlxRDhURHhXcGtzem1rZVI4c2xJZnFwLWZycjY5czl1MlRPMDcxM043cjg0S0k?oc=5",
+    "data": "16/12/2026",
+    "fonte": "Prefeitura de Aracaju",
     "risco_pontuacao": 0,
     "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
     "entidades": [],
@@ -510,16 +540,6 @@
     "recomendacao": "Revisão manual necessária"
   },
   {
-    "titulo": "Incêndio deixa navio que trazia cargas à deriva no litoral do Brasil",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcUJHcTFtakJqSk4wOUwyN1hhcmozVGI2RlZYNHVPRXVZdjRfZHdRVUR5dElZMzhVcGRUWjRPeUFTa0c2RnVYazhUTnRXTHpZVEV3X0V1VkZtMnhyVmRFQVVQVjB4VHZLUUg4dGJIbVI1Q1B1MWk3WDFhXzByTFRYMmJ0Vkt6RzQ5UWF3RTRrS1dCcFRQNzV6Nk9WUm56R1QtSFZsRUh6bVpyT2F0NEc5TGNfVkxELU4wZmVKMlpLS1ZWMzJKMWdr?oc=5",
-    "data": "21/10/2026",
-    "fonte": "UOL Economia",
-    "risco_pontuacao": 0,
-    "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
-    "entidades": [],
-    "recomendacao": "Revisão manual necessária"
-  },
-  {
     "titulo": "Esperas de navios sobem em Santos e chegam a cinco dias em Navegantes, enquanto Paranaguá revisa regras de atracação",
     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxON2FiekV1RjFTaEhiV1hUd3FYXzYzSTNLc28tWllFZUI4bDB1c0xFR1MzQjNLVVhIR0tTbzhvTGs3Vk9BcVlLUGJ3NV9ubkIwLUdaQjZGWGFfRjZiekt3UFEwQVRJcW4xblpid3RkNmUzdGM4ZUVGYmp5MVRWOXlIR0JVaUlEcmZ5ekNYcjFLdW4xMUY4czVYSk1iRFBucUlBRWx4VjNZWWtlMEEzRndUb1BLZERBRG1LSmJUMDRjRTJYRWNzVi1paGY0VzNqczF6aUxNd2VGWmJ1UW5tZ3NpZThESGlwOS1uemZuem10V1FhVFJmY0hoWFNOOGlYamJvWE82SmwwMndHZw?oc=5",
     "data": "19/10/2026",
@@ -550,6 +570,16 @@
     "recomendacao": "Revisão manual necessária"
   },
   {
+    "titulo": "Svitzer incorpora em Gotemburgo o maior rebocador elétrico do mundo",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdmxJeXE5SzBNMFpOc2pXTkxZOEF4d0YwRmxHZkRMejh5ejlGRTBxZFR3OXNSUTVxeHlrSTFWcm1pUmxmX1phVlc5Z0ZwUmRERnFHdFh4MWx5VEpVdXRaTmFSVGprakVPU3p3LTlmcW5IQ05XZUJxb2VEUHBNOTJDQXk3SkM1RDAzdFJaNG93NVY1M1VSSFU4TngyaXZYR1JuMEZpSFhhTnhxYkxBRDhzbTZ1Mkg?oc=5",
+    "data": "15/12/2026",
+    "fonte": "Data Portuaria",
+    "risco_pontuacao": 0,
+    "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
+    "entidades": [],
+    "recomendacao": "Revisão manual necessária"
+  },
+  {
     "titulo": "Svitzer recebe novo rebocador que apoiará operações portuárias no Brasil",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ3o4cEJWUUtlM1lIcDlneS1XbTFHX3E5UXMzWGNHQk1jY0txQk5NVExfbVFVMVYyZGljWU9hYVJfWm50NHhhXzF4Qm1FTmpZUjBtcGFOblp4bjZXTGJweFJMMUhLRlBGQ1RNVWo5b0twSUNzRXhZamZOZ1RheXVBZWtRb1U3NTRBUlM1aFctbGVhRUM1OXNLTDl0WUJQUlpPZkE?oc=5",
     "data": "17/11/2026",
@@ -563,6 +593,16 @@
     "titulo": "Svitzer recebe o Encantadas, seu terceiro rebocador construído no Brasil",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNHFJUDhrV2h0MGp3UExiN3pmakpxRjVlQ2lHQmx5QnRhcDRteHBmU2l5ZWtfd3J4MkR6eFJMZl9yYUd1UWlvbDJYSG9YbUFHUHVtNFBuT2E1Sjdfdnl2TjMxYS16eWpicEJNZkR4QW05aWFyYm1yem5vOWRtZEg3MFdYQ3JKNThpVy1HTkFtdnNaeUVBNXNIcGxtZ1ZJal9YdFU0c01Hc2RqbnBfcDdTSWdzYllVaFY1ZUE?oc=5",
     "data": "27/11/2026",
+    "fonte": "Data Portuaria",
+    "risco_pontuacao": 0,
+    "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
+    "entidades": [],
+    "recomendacao": "Revisão manual necessária"
+  },
+  {
+    "titulo": "Damen firma contrato com CPT Towage para primeiro rebocador ASD 2312 no Chile",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRzNFdGpUTU9lUVlKRVFSbUFBbmpFRnZSUkc1N0dWejd4NFpPSGlyYTJteVVsSDNhUHROejRQNkR6bE1BZlJEZElUZS1IOW4zTFNRY1dJbHZIVzF0RWlKNkdoQ29HNmUwalFHQkhQMDZ3RjNUckhHXzI2SldudmUtYWxlVXNiRVhaTFMxb0c4LWs1TDU5M2d3clZFWUtGNjB0SmtOd05FRHdmWFZmdlVNcmNxdE04R05BX1F3djRlTkMzUQ?oc=5",
+    "data": "09/12/2026",
     "fonte": "Data Portuaria",
     "risco_pontuacao": 0,
     "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
@@ -590,30 +630,10 @@
     "recomendacao": "Revisão manual necessária"
   },
   {
-    "titulo": "O que é uma plataforma FPSO e como funciona a produção de petróleo no pré-sal?",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KT2dNS3NxT1hidXdVV09Kazc4cm0tQmJQTE5mVXk0U2I0akpTbXVHVEZ6a1ZsX0R3aXZTSWk5NGNOMWxqUzFzdmJQZDVYLWN1dWl3cU1YcUg1OVc2dTBMSl9sS0FyaUsxSkhYY2VCQ0Q?oc=5",
-    "data": "11/11/2026",
-    "fonte": "Revista O Empreiteiro",
-    "risco_pontuacao": 0,
-    "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
-    "entidades": [],
-    "recomendacao": "Revisão manual necessária"
-  },
-  {
-    "titulo": "Plataforma de petróleo afunda na costa da África e deixa mortos e desaparecidos; veja o momento",
-    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPaWQxd25FMW5TZlBwcGhkbEg5UTJEbVduOXpRVE9vX2Z2bDUyVkxRRFMzX1dxZ3B3RW05aGpKOVJXSkk4NGtsODNYUWJJeEhoUjJKR3hDb1BEZWdDNjZncWFfU2hIcFgyRkw1U3ZDQlE4ZnlOYnEwVl9Ubzk4c282alJwR3lvOU1FMllvLVVWbFgtZ3RjaENvY0lKYjdrcnNiamNDelFNekZGOHRBUDhKdXBPdWFtS3lybTdDMDVSWjVseDc3SXR5RkY0TkpDNk1ORzhuRWFJREY5RmpTc2NVUlM2NmhQQWZ4VFVzMXlaVmHSAf8BQVVfeXFMT2pSdERTRHUtd0NWVmkzWXJyRl9xc0pSZ0NmeXVtU0daVENybUg1Vi1CRUJ3RTFHaGQ4V2JtVGNDc215enlhRTEtcU5RcWZSWFlJQXJEYUdrMUhfM1NuTXVFbHBqc2lkXzNJUVhpMVNfdmNMOUVxS0FXbjhXZjI2RDNZVHZzUzFGVENkOEp4RThsTURxdEdDbFd1Y3dUX0dNT2lNdWw4d1NEQ0xJQi0wNG40OGZDTEh5TmJDSXBrY0d3X1JKRUt0R3BCaTVSZkl3TkJ5YVZZTE9nOEpCNGo0ZURPdThQejFwUjFTRVNZcmF3YmRKTzhNbWJTWkk2V0tB?oc=5",
-    "data": "27/10/2026",
-    "fonte": "O GLOBO",
-    "risco_pontuacao": 0,
-    "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
-    "entidades": [],
-    "recomendacao": "Revisão manual necessária"
-  },
-  {
-    "titulo": "“Empurrando” o Penedo? Manobra de rebocador chama a atenção em Vitória",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdnNMYUpjUnhlWnhQdDZJd05RbWlZWGNFNFRRcVo0bVJoUncwMlZFTHdxTkF1YXFWWUZRSVl5dkdJY0haa3RRRlNYRXo3emRJdldXRVB1Q0V1TC1JWUJlRTVzdUtlNmFFWUR1VTJFcGJHY3VUVUZodnNwbkdwcFM0WlBlVERyTnExY1RabHFmSkprNGhqSGZHZWpnWFc5d1JTb1ozWlNQbWE1Qzk5Qm5n?oc=5",
-    "data": "29/11/2026",
-    "fonte": "Folha Vitória",
+    "titulo": "Navio de construção offshore consegue içar módulos de até 60 mil toneladas de plataformas do mar de uma só vez: casco duplo abraça a estrutura antes da retirada",
+    "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPcWN6elNhMWZjWWlTTXgtd0Vpdmlzc1V5Z0dXWjgwRnAxX2NWU1RWQm5OUE1vUzdjeWVQcG53dzNyOHlobmxIZ0M5SGJkMG1wLVNIc1dHUnhQd1BDTU5qZGg3S24zZDllV1p1ZTVabDYzNTBxTEwzT1FCQUcxUTl0WUttbndLUmQ0Y05IalI1RWNmbmxrOEdwcDFoMDBTTjhqU0xHdnRubGFjd1gzNHNvV25CSnN6c1htNVQwMEVtM1Y4LVhuWk9vbnJqZTdnSUhmN29qbWpYSDJfS3FMVFM1eFpMYTAxck1TX2ROZ3JlVUJXTHY3QUQxdm00YW5TcGpvd2FJSThWbVI2Q3I2MGtYV0daNFVGMUFkMlQ5U2UxSmZoeHdmZHBEdE85MA?oc=5",
+    "data": "31/10/2026",
+    "fonte": "Portal UAI",
     "risco_pontuacao": 0,
     "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
     "entidades": [],
@@ -690,20 +710,20 @@
     "recomendacao": "Revisão manual necessária"
   },
   {
-    "titulo": "Brasil avança em acordo internacional sobre indenização por poluição por óleo",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSTVFOHYtNlBheTZQRnRhX2FkWmcyYXY2SHB2NnpmOWNnU3h0OUhzbWtzcnFQbXNxeUpUN3dFRnNGV1k0TWxfekppUEszWU5oMVRSS0U1MHdOamRscUZldDQtSXVaWjdoV0kwbEZuSTBQUjlYQXZpWUxNdF80aENoa2hRRnlDVGVZdDc2VXBwVVJHZmVxeWtuZ1RiVEluVTEycS1Sb0I0UndKdVhIMVN4ZGFRZWZkMnhqQVhUNmJKcnM1bHhyLTFPSUlR?oc=5",
-    "data": "09/11/2026",
-    "fonte": "Agência Marinha de Notícias",
+    "titulo": "Polvo de 3 cm vive em latas e garrafas devido à poluição marinha no Rio de Janeiro",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdmtKaDczd3pBaHlIYl9IWUl4ZVR6TDdLUXlVQldoREZvdWc5YllkaUo5ZVJtMGpLNGN1NXBVRVZOY3NPd0p2S1RmWVdZZjA1blFTZ1F4bTByQVNCRGVXaXJzOS16azJlb0hycXhpOTlFbDJsLVNUSkRYZXdYOUlOUGwtTXhVV3VoM1Z2dUJtYVhpMi1pVUY2YjR3OWlhSkp4QlZpcmg5YjNDNWR0eDJqZ9IBtAFBVV95cUxONkk2c2t6cDJjS0J6VnRMWGJwQ1EwUk4zWVk3cTV3a3pCTG9BcjRPVkYxZGZmYzJib0dVYTd4UHNJc2pMdmZjNl9zNnowdFJkeHk0T1pCTmtpbVhVZHVTeGY2clBZOFdxVFRXdks5ZXlEZkt2bXFvcVhyOUVGOHNyRmN0cklsREU2cmtVZW5tUnhXZTV4cmpRYnFpRmZwZTR6RGVTLTlBbDdWSmdaTDJUeUwwX0c?oc=5",
+    "data": "10/12/2026",
+    "fonte": "Folha PE",
     "risco_pontuacao": 0,
     "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
     "entidades": [],
     "recomendacao": "Revisão manual necessária"
   },
   {
-    "titulo": "Polvo de 3 cm vive em latas e garrafas devido à poluição marinha no Rio de Janeiro",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdmtKaDczd3pBaHlIYl9IWUl4ZVR6TDdLUXlVQldoREZvdWc5YllkaUo5ZVJtMGpLNGN1NXBVRVZOY3NPd0p2S1RmWVdZZjA1blFTZ1F4bTByQVNCRGVXaXJzOS16azJlb0hycXhpOTlFbDJsLVNUSkRYZXdYOUlOUGwtTXhVV3VoM1Z2dUJtYVhpMi1pVUY2YjR3OWlhSkp4QlZpcmg5YjNDNWR0eDJqZ9IBtAFBVV95cUxONkk2c2t6cDJjS0J6VnRMWGJwQ1EwUk4zWVk3cTV3a3pCTG9BcjRPVkYxZGZmYzJib0dVYTd4UHNJc2pMdmZjNl9zNnowdFJkeHk0T1pCTmtpbVhVZHVTeGY2clBZOFdxVFRXdks5ZXlEZkt2bXFvcVhyOUVGOHNyRmN0cklsREU2cmtVZW5tUnhXZTV4cmpRYnFpRmZwZTR6RGVTLTlBbDdWSmdaTDJUeUwwX0c?oc=5",
-    "data": "10/12/2026",
-    "fonte": "Folha PE",
+    "titulo": "Brasil avança em acordo internacional sobre indenização por poluição por óleo",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSTVFOHYtNlBheTZQRnRhX2FkWmcyYXY2SHB2NnpmOWNnU3h0OUhzbWtzcnFQbXNxeUpUN3dFRnNGV1k0TWxfekppUEszWU5oMVRSS0U1MHdOamRscUZldDQtSXVaWjdoV0kwbEZuSTBQUjlYQXZpWUxNdF80aENoa2hRRnlDVGVZdDc2VXBwVVJHZmVxeWtuZ1RiVEluVTEycS1Sb0I0UndKdVhIMVN4ZGFRZWZkMnhqQVhUNmJKcnM1bHhyLTFPSUlR?oc=5",
+    "data": "09/11/2026",
+    "fonte": "Agência Marinha de Notícias",
     "risco_pontuacao": 0,
     "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
     "entidades": [],
@@ -760,16 +780,6 @@
     "recomendacao": "Revisão manual necessária"
   },
   {
-    "titulo": "Óleo do MSC Giulia cai no Rio Itajaí-Açu no porto",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQklFWEJIQ3h2enRGNm9FSS01YVpmMHh2VmJaOU40X0JKUGV5MkM4YVRKQW1aRWxqZWtveXRjRkQyamVNOWhmcFVHYTNmN0hhM0tmdWFCVW14SklhMnRMTDVNOXVzM01CVFVKbVhpODlsNDJ0SGx3dnhtYTh6dFZZY0ZfajhuYnRHYVRQM05qNA?oc=5",
-    "data": "01/11/2026",
-    "fonte": "Naval Porto Estaleiro",
-    "risco_pontuacao": 0,
-    "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
-    "entidades": [],
-    "recomendacao": "Revisão manual necessária"
-  },
-  {
     "titulo": "Navio da Corazul é proibido de deixar o Porto de Santos por decisão da Justiça; entenda o impasse",
     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQd0lwdkwzMm5hMGt1aFZIZmZucHE5d2NlSzlJQm9NcURaOUhQMlRUYWoxMGxubXRoOU8wbDhFRmpqeGhORGlTc2lENm82dkZMMWhfTUtucVVQVFJhZmVHLXdZX3J3WlIxdmx5ZVhOd1p2bjJVeWNiZktXU3RIOEJuWDFQTV9laU1Mc1E?oc=5",
     "data": "24/11/2026",
@@ -780,20 +790,20 @@
     "recomendacao": "Revisão manual necessária"
   },
   {
-    "titulo": "O Navio Buenavista. A Corazul. A Travel Viagens. Os R$ 6,9 Milhões. A Justiça e a Retenção da Embarcação",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbGRnZGVsWTJFM0NCdUplUVRsTEdTWjB3ZWZkVnRjd2R1amdWYmRqWFZLcEI4eTIyb1BJTTUzUlpGaFZDNFpOeVpDeXZ3Nm5IQjBQNXp2b2d2ei1Ib3N6Q1p0ejcxZnhVX0NvXzZvOFh1bm42M1dCemtJTk90RHpiQnMwOFI5TUc5LXcyQjNXaXRVZTUtU3QyNF9FWGNwWENydHc2QV9RNTA1UWxVazR5U2pKdmNqUzFwV085ejBTSFpVTFo1?oc=5",
+    "titulo": "Navio da Corazul permanece retido no Porto de Santos",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYU5oeTRKcW1INGpEZXFieWVsa1RHZlZoNmxoMWV0QWtSTGoxclJYTFJLUjdIWmY5dEQ0cFpxRm05QWVBR2V5V3pjRnlsZ2ROSTFxUkxqR0MxT1RFYTlra2FvSzg3cEJyWU5iemlMYkJLWW4xbVdmZUp0RDgzVmpWalMzelZDWjQ2d01KSnRFWmtsRGcwR0E?oc=5",
     "data": "24/11/2026",
-    "fonte": "O Antagônico",
+    "fonte": "Brasilturis",
     "risco_pontuacao": 0,
     "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
     "entidades": [],
     "recomendacao": "Revisão manual necessária"
   },
   {
-    "titulo": "Tribunal brasileiro determina a arresto do navio de cruzeiro Buenavista, da Corazul, em Santos",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWnVYb0tqQVpuY1h6cFk4SnhWZFdFTHdlNzRDaFM0S3hJc211dEtYUkxKajVHNVpkRk9mbE83QlUybTlSTWRmbGo1VGR3SWVBcmswdUl5SGd5NS03eU5fczl3TGxodWw1VDFsRmVmVXpMVFhZMVVNUUNGRVVKUWpvQi1ISVNjM3o3Y1FWalZMcFlicFFHUzZQOTFDUXc3MmJOblVFNmVzci1DV2ZFN0xWTDJiNnBvQXY3eFhCRmprUUpXMkxxdnZhVnJrSFM2cmlQb25GZ2V3?oc=5",
-    "data": "23/11/2026",
-    "fonte": "Data Portuaria",
+    "titulo": "O Navio Buenavista. A Corazul. A Travel Viagens. Os R$ 6,9 Milhões. A Justiça e a Retenção da Embarcação",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbGRnZGVsWTJFM0NCdUplUVRsTEdTWjB3ZWZkVnRjd2R1amdWYmRqWFZLcEI4eTIyb1BJTTUzUlpGaFZDNFpOeVpDeXZ3Nm5IQjBQNXp2b2d2ei1Ib3N6Q1p0ejcxZnhVX0NvXzZvOFh1bm42M1dCemtJTk90RHpiQnMwOFI5TUc5LXcyQjNXaXRVZTUtU3QyNF9FWGNwWENydHc2QV9RNTA1UWxVazR5U2pKdmNqUzFwV085ejBTSFpVTFo1?oc=5",
+    "data": "24/11/2026",
+    "fonte": "O Antagônico",
     "risco_pontuacao": 0,
     "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
     "entidades": [],
@@ -840,9 +850,9 @@
     "recomendacao": "Revisão manual necessária"
   },
   {
-    "titulo": "Índia contrata reforma de R$ 296 milhões para trocar a propulsão a vapor de uma fragata de mísseis por diesel",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUkVrb0tteTc1dmlaeG5UU08wLWl5V3FLMDRKVmlkVVJOWHFGaTZUaE81czVRbTdlQUtDd2JqMXV3aEpDcVVaYlFCSUtZNGhkZlBNTnlyRXg3blEwWHIxRHFZUjlpR3JVN2xVTUdmekdSekpyWXdpczlGZ3ZwWDU5RXY5c3BaaGs?oc=5",
-    "data": "11/11/2026",
+    "titulo": "Marinha do Brasil tem 69 navios, mas a manutenção da frota ficou abaixo da meta e reparos foram empurrados para 2026",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZWlKa1Ryc1l1ZVd2WWdHSTNYemc3SWRveVJ3bkJ5MzgwaUxjWnpjN1UyZFJQVTNtQk5kZjRnM2RyUnVZbUNvYndXQVRxYkxkWkJFMktRNDQtNFFuWGZMM29fYmNTcmxVUVc4aEVscTlhcUowRVd4SEIwUGlSaXd0aW9pOWptRmN1UmxyYjM4d3Y3eG8?oc=5",
+    "data": "08/11/2026",
     "fonte": "Naval Porto Estaleiro",
     "risco_pontuacao": 0,
     "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
@@ -890,19 +900,29 @@
     "recomendacao": "Revisão manual necessária"
   },
   {
-    "titulo": "Governança marítima: os desafios da coordenação interagências na proteção da Amazônia Azul",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeWhvZWNqWW9WOHdlaXNZelBVZU9nTTNRcGV3YUFwOVVINTlTck1ERS1iYnlkU2NoTWdsZ1RTenhLQUZBTVNUSWs1RVA5aUhjZUgtbHJrT1VQS2g3eUhnNldQakR5LXlXd24zWXhCYzNLbU1UZm5kejJ3ZmJTRWZ1Tjh6Y0phVUFFano5LUJNYkFNRTA5YUx3?oc=5",
-    "data": "14/12/2026",
-    "fonte": "Defesa em Foco",
+    "titulo": "Armadores voltam à Justiça contra cobrança sobre água de lastro no Porto de Santos",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdnNWdHVFM3FrbXJMWmxTdVo4VlRmVzZRSEZFb0d2WVVYRWtZa3lDdmxHaEtsVkVaTk94QjNkcGlFTlYtTHZ2Mk5sTHpkU3FmdWpYQUhCT3FFMG5SeVNrbTFnV1pQWGtoUjR0ZE9vYVNzdEJ0TXhTR19xR0YyN0x5NGtfTHJTQW95VzZEZWVLMHd3Nnc2Nmt3cmg0cS1Kd3REcUgySzJMbk5zRWRHSVBGVEZpMzdaVnpNN0ZV?oc=5",
+    "data": "30/11/2026",
+    "fonte": "DatamarNews",
     "risco_pontuacao": 0,
     "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
     "entidades": [],
     "recomendacao": "Revisão manual necessária"
   },
   {
-    "titulo": "IMO identifica 587 navios com bandeiras falsas e alerta para riscos à segurança marítima",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVm1oSmt3WUFjbENvMDcwZTVqVzNMc0EzY1haMlJ0TkNsd052ZUl2b3gya0UzeG9DSHpLcFk2WTczemxDbTZiLS1uVjBmRE1fdDlPRUp1TUtRZ28xNnpHbUVzUU4yVVJUVXBIRTJ5Z0JHeWRJZ3N2emFDY2Z5bGNGRlVIU0tUMjhLRG1N?oc=5",
-    "data": "30/11/2026",
+    "titulo": "Navio afundou parte do próprio convés para receber uma plataforma de petróleo de 90 mil toneladas e atravessou os oceanos da China até o Brasil carregando a estrutura inteira",
+    "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNVnZHa3BjV2VmRTQ4cjVBWFZxRHlRVnNqTy1GU014UFptSHFpZGxYNVhTU0RxOTBuVDBQU0FUa2I4NE5LVnJxN2RiMWh3X3NTbjlwZTNZUnZ6NnRqS0FJYlVVZ3FMMW1uaXFlYnJhdmVSVUVtd2hudk1ULV9VRHlTLW9TUDhOcUhiSmRxb0ZySW4zNlQ2UTNvWDA0QnFnNmx4RnRka29OYlZCaElfeGVwZGkxNDlsYW9PallvR08tOG1oUFRXY3FvOEQ1RnNuenBUVWxmb0QwRzVjclRDUThHUC03cTJwSXN3S19BOU4yREl3RW1qcl9BZmlVV3BBblNoeGJhZS13c0tiNERqXzdSdkdYTkNhbWdHaFM3RjdaVXZtSVVIUnY0YUYwTF9lSjFTNl9rTVhvVTZnX2hlZlZEejZmLXVkalU0OGJJUHhR?oc=5",
+    "data": "25/11/2026",
+    "fonte": "Canal Rural",
+    "risco_pontuacao": 0,
+    "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
+    "entidades": [],
+    "recomendacao": "Revisão manual necessária"
+  },
+  {
+    "titulo": "Governança marítima: os desafios da coordenação interagências na proteção da Amazônia Azul",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeWhvZWNqWW9WOHdlaXNZelBVZU9nTTNRcGV3YUFwOVVINTlTck1ERS1iYnlkU2NoTWdsZ1RTenhLQUZBTVNUSWs1RVA5aUhjZUgtbHJrT1VQS2g3eUhnNldQakR5LXlXd24zWXhCYzNLbU1UZm5kejJ3ZmJTRWZ1Tjh6Y0phVUFFano5LUJNYkFNRTA5YUx3?oc=5",
+    "data": "14/12/2026",
     "fonte": "Defesa em Foco",
     "risco_pontuacao": 0,
     "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
@@ -920,20 +940,20 @@
     "recomendacao": "Revisão manual necessária"
   },
   {
-    "titulo": "Retomada operação de resgate da avioneta e dos corpos dos três portugueses na Galiza",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVUd2WW4wZTZhNmZlSW9DZ19ZUTZtQVVuV1RpV0tiWHlXdGd2bmF0LU5UcnhOVEJTd2VUWC0wS3dSQlZHZ3lTbkJ3eElnZ0M2aVRsdFI2QkxPaVZwYXRDS3o1NFBrbmVoSUI4SmNTbzJTMEFEU01RNjNkSElPWDR5eUJSNUoxSEhlZENKQnp5UExXZVZYMVFWclA1U0FHSW5nRlFUNmZQWFVCbk9fUmhqX0pKUkJoRUVwUmRlQ3ItZmRsWUx2WjdZ?oc=5",
-    "data": "14/12/2026",
-    "fonte": "Plataforma Media",
+    "titulo": "IMO identifica 587 navios com bandeiras falsas e alerta para riscos à segurança marítima",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVm1oSmt3WUFjbENvMDcwZTVqVzNMc0EzY1haMlJ0TkNsd052ZUl2b3gya0UzeG9DSHpLcFk2WTczemxDbTZiLS1uVjBmRE1fdDlPRUp1TUtRZ28xNnpHbUVzUU4yVVJUVXBIRTJ5Z0JHeWRJZ3N2emFDY2Z5bGNGRlVIU0tUMjhLRG1N?oc=5",
+    "data": "30/11/2026",
+    "fonte": "Defesa em Foco",
     "risco_pontuacao": 0,
     "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
     "entidades": [],
     "recomendacao": "Revisão manual necessária"
   },
   {
-    "titulo": "Marinha coordena resgate a nordeste do Funchal",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObjh3NFJWSDJRQVU1MzJEUU55dF9SWHZ1aDNkNHZPZUhIaWJkR0tNRzFKQ1NmLUlmWTVWVHJRU1hoT3pua2lUNkFpNlVxempHN0hZU0t0TlhmZ04zTmYzTzJOSVNWQm5CODlyVU1ZM2tYUEpUZE02bGh3a2dHS0ZEUl91d1dpaWd0dnctUGtVYzdibnRLUTJBeTJHMFJwS3ZrQWdYOVZfQVVzUG8?oc=5",
-    "data": "03/12/2026",
-    "fonte": "Marinha",
+    "titulo": "Retomada operação de resgate da avioneta e dos corpos dos três portugueses na Galiza",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVUd2WW4wZTZhNmZlSW9DZ19ZUTZtQVVuV1RpV0tiWHlXdGd2bmF0LU5UcnhOVEJTd2VUWC0wS3dSQlZHZ3lTbkJ3eElnZ0M2aVRsdFI2QkxPaVZwYXRDS3o1NFBrbmVoSUI4SmNTbzJTMEFEU01RNjNkSElPWDR5eUJSNUoxSEhlZENKQnp5UExXZVZYMVFWclA1U0FHSW5nRlFUNmZQWFVCbk9fUmhqX0pKUkJoRUVwUmRlQ3ItZmRsWUx2WjdZ?oc=5",
+    "data": "14/12/2026",
+    "fonte": "Plataforma Media",
     "risco_pontuacao": 0,
     "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
     "entidades": [],
