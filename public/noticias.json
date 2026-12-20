@@ -190,9 +190,9 @@
     "recomendacao": "Revisão manual necessária"
   },
   {
-    "titulo": "Ministério de Portos e Aeroportos participa da entrega do Berço 98 do Porto do Itaqui (MA) nesta sexta-feira (4)",
-    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPU2xzV2otSkVjTUg2NGxUbGpWM1AwUXJZblJWOTJiR1ozNWc3ODJMWk84QXZfajhENGtublh6Nk41V2pHQmhkNnRtSi1Oa2JQMjlsMjdCMmdmNGc1YjgwN05RTHpXaUx3bjhBWl9iNGpYSjVERUktRDR4b1JMSWRyaHZjM1VBQXEtUjN6WFZadUUyb1IwZ04tVDZGakdmUXVLRFVUbS1qbTZyaU1fb0pOMEdSZVJ3V2hDVWZPcnVwdnB4c1NqemFUTnlKNFd6bVVlYzE2WGtweDFOeDAySHQtLUZSMV8wSXlHZ05GbGh0US1MTEt3TWlaY0ZJU3B4STdubkRDY3htdFFyb3c?oc=5",
-    "data": "15/12/2026",
+    "titulo": "Porto do Itaqui (MA) entrega Berço 98 e amplia capacidade de movimentação de cargas",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdy1TbVNBYVJGZEZkdTAzdThoS2l3VjNFbDB4bnR3N245Nl9hNnlIeGFzbnVMY1h5WFNoYTVkeGJYbTJObG9uTmlaUWlQa3ItZjJ6SWFhVlhqTC1zbm1tMEhiNmRCdm9GNFdpMmVSSU9pczdRWERRRDE3cGNLVUYwVlJicVdnRlVwRkwyZGxvOGJseWc1NWo4M256MlZoVHRDU1BKRlNWMU11SlZTS0FGSFp0VEh1T1Vrd0NOTmtLdk9Fc0d3WFJoZHdMM29uaFJTdVE4X3JmaG1fb1gtSzNxdVduU0REdGs?oc=5",
+    "data": "04/12/2026",
     "fonte": "www.gov.br",
     "risco_pontuacao": 0,
     "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
@@ -210,10 +210,20 @@
     "recomendacao": "Revisão manual necessária"
   },
   {
-    "titulo": "Porto do Itaqui (MA) entrega Berço 98 e amplia capacidade de movimentação de cargas",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdy1TbVNBYVJGZEZkdTAzdThoS2l3VjNFbDB4bnR3N245Nl9hNnlIeGFzbnVMY1h5WFNoYTVkeGJYbTJObG9uTmlaUWlQa3ItZjJ6SWFhVlhqTC1zbm1tMEhiNmRCdm9GNFdpMmVSSU9pczdRWERRRDE3cGNLVUYwVlJicVdnRlVwRkwyZGxvOGJseWc1NWo4M256MlZoVHRDU1BKRlNWMU11SlZTS0FGSFp0VEh1T1Vrd0NOTmtLdk9Fc0d3WFJoZHdMM29uaFJTdVE4X3JmaG1fb1gtSzNxdVduU0REdGs?oc=5",
-    "data": "04/12/2026",
+    "titulo": "Ministério de Portos e Aeroportos participa da entrega do Berço 98 do Porto do Itaqui (MA) nesta sexta-feira (4)",
+    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPU2xzV2otSkVjTUg2NGxUbGpWM1AwUXJZblJWOTJiR1ozNWc3ODJMWk84QXZfajhENGtublh6Nk41V2pHQmhkNnRtSi1Oa2JQMjlsMjdCMmdmNGc1YjgwN05RTHpXaUx3bjhBWl9iNGpYSjVERUktRDR4b1JMSWRyaHZjM1VBQXEtUjN6WFZadUUyb1IwZ04tVDZGakdmUXVLRFVUbS1qbTZyaU1fb0pOMEdSZVJ3V2hDVWZPcnVwdnB4c1NqemFUTnlKNFd6bVVlYzE2WGtweDFOeDAySHQtLUZSMV8wSXlHZ05GbGh0US1MTEt3TWlaY0ZJU3B4STdubkRDY3htdFFyb3c?oc=5",
+    "data": "15/12/2026",
     "fonte": "www.gov.br",
+    "risco_pontuacao": 0,
+    "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
+    "entidades": [],
+    "recomendacao": "Revisão manual necessária"
+  },
+  {
+    "titulo": "Porto do Itaqui prepara terminal de fertilizantes e amplia infraestrutura",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX2VRXzc0cllsb3I5ZnJhLW1nZ1M1c2VNd0FMYlhUd0lTOWtoMzl1dG5xSjB4NUF6TG9KYWI2RTF0WlV6el9FajdVUGNkN21taFg5M0Q0ZTlvbVdRUkdvQy04SWxGWVYzaXdoRHRsVzI1VkpXQlVRVlh5eUFrVHNmZGV1LVBFRUVGd2dZVjBSMDBpSVRnOVo1MGt2aWhET3VwOHAyMw?oc=5",
+    "data": "22/10/2026",
+    "fonte": "Portal BE News",
     "risco_pontuacao": 0,
     "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
     "entidades": [],
@@ -224,16 +234,6 @@
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUDRUNXBCS3FsNFU0amJ4TUhZVm1USXByVzRuYlo0Y0pDV2tTN25ZZXBGNE43TDZxWktCN215U3JHZ01saXFPbjh2bUN6S2RCaTlFMVdHaEJrN3pwNFJPc1RJSHVheXlFZm1EbnVQTGtDVm9uWTdWREhGZjJpazZhNnQ4bUFLU3U1Y3BjVUw5MnhxaGpYbmFQVklpVEF3Qk5uZUFMQnNSNWEyZERJb0E?oc=5",
     "data": "08/12/2026",
     "fonte": "GlobalFert",
-    "risco_pontuacao": 0,
-    "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
-    "entidades": [],
-    "recomendacao": "Revisão manual necessária"
-  },
-  {
-    "titulo": "Terminal no Porto do Itaqui é leiloado por R$ 71 milhões pelo Governo Federal",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTS1lU1ZDYW12dFZXQ3BPT0Rqb1BadXF6cW55cjBIWkNKaXZzY0Rab3NnOTY0QUpqTWo5a3dkUDAxb0NSa1BYZ0tzb0ljZ3pma2lGc1hzcm1pMFdKNzZnVUE3UGJic2o2VWZxZ0VZMFhxX3h2ZFlCNklKV3ZaYkZZbUVxTnFqQ3JrWjFTUmlMUVlodXdvTjFqNktVVXJhcmF4RHVlM2V1Z1AwcEtiNW5zNVhGZ0x5OFlLMkE?oc=5",
-    "data": "09/12/2026",
-    "fonte": "Blogsoestado",
     "risco_pontuacao": 0,
     "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
     "entidades": [],
@@ -320,20 +320,10 @@
     "recomendacao": "Revisão manual necessária"
   },
   {
-    "titulo": "Terminal da Ascensus em Paranaguá ultrapassa 200 mil veículos em 2026 e prevê 300 mil em 2027",
-    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPUzEyMWlVVzgzNnowMzA4TkkwUmk0TTY0bElNZTFRdEg2ZGlzVXZERlVWdmh5eFpvbDZYTUVyUUdkLTNScmtyZFJETjkwX0xFWVpXMXlIZDRsMVJubEhMdE1RVnBiM1A0U0pCMmd5Ykxjb0ZTV0JDWTQwLUJ6eUJfRjhvOUZnaFJUbUdEb05GdnI0dFNrSTV3Q25nVldKdm8yaVh3UnNsRGJLTHpKVmR1WDZpUmh4TEgtNEp6QVBHOWtBZDNZNlB2NzhtNEdRNUVGNjFjLTZTYXFDRzhjem5RRU5hblNFUDRtNkttVjV1eFZjTUVFV3RBVm5lcw?oc=5",
-    "data": "18/12/2026",
-    "fonte": "Portos e Navios",
-    "risco_pontuacao": 0,
-    "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
-    "entidades": [],
-    "recomendacao": "Revisão manual necessária"
-  },
-  {
-    "titulo": "Aliança terá escalas nos portos de Paranaguá e Itajaí a partir de janeiro",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbmJpVW5oN3hKdmFlSVRZTkxZNExlelJkYlhnZENTYVh3Wnh5WUxEaVR1N2VCMmFUekx4SGpNLWhlaFQtaDRmb1ZnT0lBYnRyMk1LbTQxUFhPa1QtTHV5LUVJc096VmJJbldyU1FKUVNBVnNvS2NFV3pkSldEangtNHJuVTVTQVBMRkVwMXlDN1FuTXd1Wmcxb2h4QlpNQjFZcVp2RXlpODRKYkI5UlUzOWNnb3pkbVRKa3RLQWp1VWVmanNlYXFlSnBXRWhaa085?oc=5",
-    "data": "17/12/2026",
-    "fonte": "Portos e Navios",
+    "titulo": "Porto de Santos define novas regras para navios serem abastecidos com etanol",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcWpPU1MwWWdlZXVrd1AzV0RiQmZBZkd0OGVBZGgtZGRlYXZmZVlqaVgtSERGWU9kSzNNd09hLWluSlBLN0EwQjA4cGR0Q0VyS0xjU2d0R2VJbDNYUmJJR0c1Tk5jeV95V2ROcTRuNEhwVHQwS0paakQtcHpJTzlGczhjWFB2cnIxamg2MTkwMlJHMDF1eXBzM0dDYzB4MVJLR2dpWlJMd0R4d0h0czRQNzFNbWZOWXg5MTlkeS0zX00wWlFWcHdWOFNiTQ?oc=5",
+    "data": "16/12/2026",
+    "fonte": "A Tribuna",
     "risco_pontuacao": 0,
     "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
     "entidades": [],
@@ -361,9 +351,9 @@
   },
   {
     "titulo": "Congresso prorroga isenção de Adicional ao Frete da Marinha Mercante para navegações",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMlF6bkNiRXcwUFdtVzZnMFg0ZWJWUTlvUDhEd2l5Z0w3ZTVqWmZmYTBKNENWekJUbHNaRnJZY2xRemc1M0tpSFVVWUVqbGktZWtONHNfdDV3cWhRR3hTSlViTHVPN1I5ZVZJZjRNaWxhVjVUcHRmTlEwa2tjdUlRVk9hREl4RmxzV0RlZUtPREtPbWFlamtzd0UxUmt2VktmMUY2cE1qRzhld3ZIMHc1Mg?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS295SlRpQU1pSUVHX1pHX0FlYTZYSExOdjl5STBWamU3VmRtRTRyUnpzSFNTN1dsdzUzN3JwT3BXVVg3UmFuTHFfZjVlM2tPMUdva29tZnZjSEhmdkRCUEVWWHdWaTdLdU4tYnE0elR1SnhFQmZvMDZGcHJmLWtLMnpscnd2VUt0SS14LWNDcUNyaFE3MmZBejFvaWdlazFiRkEtcjJIc05ENDVkNW5tS3Brd2dFOHE5c1RXQVJYQllFYWZuVEVYV0pLT2FXdw?oc=5",
     "data": "17/12/2026",
-    "fonte": "Vitória News",
+    "fonte": "Portal do Holanda",
     "risco_pontuacao": 0,
     "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
     "entidades": [],
@@ -424,16 +414,6 @@
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZWZkVFFLaW45WWYyQW1ldVpqYW1oOEh5bmtrUFFfemNnZ2dWbVJZbTlnZ2h5bWlUS01xOTM2aVZUbzNDbE5IeEppRnZ3TDRIaHNUZHItLUtsZ2FnRVdVQ3poQUVUcmdJLW81UXJzSXVBdm1vYks3ejRUaUVZMGw3R0dIVXBWajFod1dva1BJd1dtdXNfMkZJVmxsWQ?oc=5",
     "data": "15/12/2026",
     "fonte": "WSCOM",
-    "risco_pontuacao": 0,
-    "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
-    "entidades": [],
-    "recomendacao": "Revisão manual necessária"
-  },
-  {
-    "titulo": "Capitania dos Portos do Espírito Santo habilita 53 aquaviários como contramestres",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMmhDYXVjZm4tUF9reU12Smw1N1ZzVGZidmpoZG5QYlE0N05NMzc3aUNDZDB1RkZMNF9rbEc3SGQzVWkwYV9iZVFReWZoVUVNd3o3UG1WVTlfSTkwcHotLUVSNnVyaHFobkJXVG44MXFfajlyYWlmQ1VIOU1ZQTVLS3dWTWxOQUx4aW5oemFYV2xvVS1GVTh2M0kyYXNnS3c4cnJqYmdRTmxRaWM?oc=5",
-    "data": "14/12/2026",
-    "fonte": "DefesaTV",
     "risco_pontuacao": 0,
     "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
     "entidades": [],
@@ -550,6 +530,16 @@
     "recomendacao": "Revisão manual necessária"
   },
   {
+    "titulo": "Svitzer recebe novo rebocador que apoiará operações portuárias no Brasil",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYnlWc0cyd25DR2F4el9ManZWQzJXWWY5MWhINllrWHprbXhTR0xSWnlXdUFFdlMyN2FzN1lmZVRKejRTU25GRVAzU2ZkT1VRSEIxMUItR1NCYjk3WUhkNGRlTnBBSjZvUF9JM0RabUUwWjFSTXk1eEgzN3RDNXp3YkpYU2JsVndrMHhBN2t1S2lMMzBqbFFyRkdpU05YOWV1b2dMTktnZjhaaDh4eUV5QkdB?oc=5",
+    "data": "17/11/2026",
+    "fonte": "Jornal Portuário",
+    "risco_pontuacao": 0,
+    "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
+    "entidades": [],
+    "recomendacao": "Revisão manual necessária"
+  },
+  {
     "titulo": "Svitzer recebe terceiro rebocador construído pelo Estaleiro Rio Maguari e reforça operação em Suape",
     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPa0JNa1dsQ0NHb1RCRjVEdHR2ek80NzlIcnFUVVFzSHlrWUlyclZLYk1wTkMydWpMVFRGRDJkV2I3TjVmSGlhYmRVZjhZWEVxd1IteUxEcnUzazJGOHVVbTJnQkR3QzQ1WHBDdUhjSW91TlgyYVRTSU1ZZjdfZFZDMUpPUHpVNUlDUlVsUXNTODJxRG5sNzN4eERmMlpLVzVadWZzR0E1NElmMk1QTmV6ZHNlZUg3Y25WSUpseHFBd2pQckhzYTlKbUpzZWdTZ0l1Q3A4LTcwWTlITkVUNVVfYlY3MndGWnlQenE4?oc=5",
     "data": "23/11/2026",
@@ -563,16 +553,6 @@
     "titulo": "Svitzer recebe o Encantadas, seu terceiro rebocador construído no Brasil",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNHFJUDhrV2h0MGp3UExiN3pmakpxRjVlQ2lHQmx5QnRhcDRteHBmU2l5ZWtfd3J4MkR6eFJMZl9yYUd1UWlvbDJYSG9YbUFHUHVtNFBuT2E1Sjdfdnl2TjMxYS16eWpicEJNZkR4QW05aWFyYm1yem5vOWRtZEg3MFdYQ3JKNThpVy1HTkFtdnNaeUVBNXNIcGxtZ1ZJal9YdFU0c01Hc2RqbnBfcDdTSWdzYllVaFY1ZUE?oc=5",
     "data": "27/11/2026",
-    "fonte": "Data Portuaria",
-    "risco_pontuacao": 0,
-    "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
-    "entidades": [],
-    "recomendacao": "Revisão manual necessária"
-  },
-  {
-    "titulo": "Damen firma contrato com CPT Towage para primeiro rebocador ASD 2312 no Chile",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRzNFdGpUTU9lUVlKRVFSbUFBbmpFRnZSUkc1N0dWejd4NFpPSGlyYTJteVVsSDNhUHROejRQNkR6bE1BZlJEZElUZS1IOW4zTFNRY1dJbHZIVzF0RWlKNkdoQ29HNmUwalFHQkhQMDZ3RjNUckhHXzI2SldudmUtYWxlVXNiRVhaTFMxb0c4LWs1TDU5M2d3clZFWUtGNjB0SmtOd05FRHdmWFZmdlVNcmNxdE04R05BX1F3djRlTkMzUQ?oc=5",
-    "data": "09/12/2026",
     "fonte": "Data Portuaria",
     "risco_pontuacao": 0,
     "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
@@ -800,20 +780,20 @@
     "recomendacao": "Revisão manual necessária"
   },
   {
-    "titulo": "Caminhões movidos a biometano produzido com resíduos da cana já levam cerca de 870 mil toneladas de açúcar até o Porto de Santos sem consumir diesel, em operação da Copersucar com a BioRota",
-    "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQa0RYVWRmaEhLazlIMGY2MFl4Z0JjZnB2Q2hKNHFCY3ZMQkN0X3NGODJwSEt4UnF6RHhfVnRzN1I3UVdiVC1fRmU4S2NucENVUGZnMTFIdnRFQ0o2OWFmbEFqbmh1ZS0xSnJTR0lRMS1tcmNBUzBPSUlnaExrMFRoSXo3MWNsUE9fSjdKNWcxTkxKVGlKM0Myd1JYS3BmTlRxM2ZLTXhOUE1NYmkyaFY1YUNVVnRhZl8yeFY2Ui01X0dzZzVGMkZxcmZWYVZMektJdWNfMHRaLTFBSmh3UU5QYk1SSklDeF9KclVkS0I3MHN5ZldOcHVPZEM1LVBmcHZjVGdZZ0F0SmVnR1BEa1Q0MEJGbTEtNWMxSjJtd1RUY0swR1p3RllpWkFOYnVJV0pLaHRhU1VBWjNfZjFaS0FwQUhkblBTcDBEWEVhcXYxUC1TTDJ0OVE5N0U3TEFiZw?oc=5",
-    "data": "11/12/2026",
-    "fonte": "Olhar Digital",
+    "titulo": "Vazamento de óleo atinge Rio Itajaí-Açu durante operação no porto",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRG9tdUctUk1kd3Rqak1NdmV6WWN2amFfbW01U3lpX21tQUpUZHBBZ2JRWTVsT2hScWw0ME5Scm1hdlVUcEE5OWNPQVNHX3B0UzE2WjhOUnVSUGphZGFRcE1fUGdtTVFPOExKRUxNZ3NtOVZMQmJwTUFJNV9pT1dUaTZ6b2lsdHNaanFjMUtMcUNaLVp1YTlWREtn?oc=5",
+    "data": "31/10/2026",
+    "fonte": "Portal BE News",
     "risco_pontuacao": 0,
     "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
     "entidades": [],
     "recomendacao": "Revisão manual necessária"
   },
   {
-    "titulo": "Vazamento de óleo atinge Rio Itajaí-Açu durante operação no porto",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRG9tdUctUk1kd3Rqak1NdmV6WWN2amFfbW01U3lpX21tQUpUZHBBZ2JRWTVsT2hScWw0ME5Scm1hdlVUcEE5OWNPQVNHX3B0UzE2WjhOUnVSUGphZGFRcE1fUGdtTVFPOExKRUxNZ3NtOVZMQmJwTUFJNV9pT1dUaTZ6b2lsdHNaanFjMUtMcUNaLVp1YTlWREtn?oc=5",
-    "data": "31/10/2026",
-    "fonte": "Portal BE News",
+    "titulo": "Caminhões movidos a biometano produzido com resíduos da cana já levam cerca de 870 mil toneladas de açúcar até o Porto de Santos sem consumir diesel, em operação da Copersucar com a BioRota",
+    "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQa0RYVWRmaEhLazlIMGY2MFl4Z0JjZnB2Q2hKNHFCY3ZMQkN0X3NGODJwSEt4UnF6RHhfVnRzN1I3UVdiVC1fRmU4S2NucENVUGZnMTFIdnRFQ0o2OWFmbEFqbmh1ZS0xSnJTR0lRMS1tcmNBUzBPSUlnaExrMFRoSXo3MWNsUE9fSjdKNWcxTkxKVGlKM0Myd1JYS3BmTlRxM2ZLTXhOUE1NYmkyaFY1YUNVVnRhZl8yeFY2Ui01X0dzZzVGMkZxcmZWYVZMektJdWNfMHRaLTFBSmh3UU5QYk1SSklDeF9KclVkS0I3MHN5ZldOcHVPZEM1LVBmcHZjVGdZZ0F0SmVnR1BEa1Q0MEJGbTEtNWMxSjJtd1RUY0swR1p3RllpWkFOYnVJV0pLaHRhU1VBWjNfZjFaS0FwQUhkblBTcDBEWEVhcXYxUC1TTDJ0OVE5N0U3TEFiZw?oc=5",
+    "data": "11/12/2026",
+    "fonte": "Olhar Digital",
     "risco_pontuacao": 0,
     "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
     "entidades": [],
@@ -880,6 +860,16 @@
     "recomendacao": "Revisão manual necessária"
   },
   {
+    "titulo": "Processo seletivo oferece 50 vagas para atuar nos portos de Salvador e Aratu; inscrições começam nesta segunda-feira (23)",
+    "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNZHBBcGY4WjE2a2FQd3NyU2lLdlkyckV6ZzlfWWN0RW84RjYxemV6amNqYXdxUkQ0RW5ER1U0ZTZQb3EycmlTTUgzUEZGSFVidGNia1RXQW5xbWQxbVJOcUdac2c4RDdtZGNETWx4MGt6WkpoTjY3amVnN2k1ZVBzU1N1UmJpY29JeUFsaUdsdW40RTQ4R3VHdm1Kc3JpX3lNTkJMS2cteGh4ZG5wXzJ6TmRkenJJOUd4UXhnS1VkVG14cFdKV19td0J1VGVEMGQwemgtLXo0MW16ODBUMTk5VDE0Vmlya29QZkMzVE5oRzVaUElvd3kybno0Skt2VUdXZExnSDBEc3lMb0NTbkszNHY1MzNwZ9IBpAJBVV95cUxQS2Q4VUpsaUcwYTE5dmttanlpdDBwRHVQUERxVDBvRkphVl9icldOTGM4d2Jtb3JqUWZ3LTA4THBBeHZSVDNRLWVKd3FEUzU1SjlkODE4dERsaklkaW13TkltOFB1dkFqNHRrTUhEOW00ZnEtenhRV184WUcwUURWeF9HUlJMR0xHY1pRT0czb0VxT0FXR29BNU55NndHVzZvekRfcXpLRVc3SUZmYW5PdVRPUW84LVMtUEdHdURpVXoxZm51dVVpOF9sLWdWMVNpR0w5R05vQzJVNDVxSDNEeWMzeHdiSkI5VTFZV2JYTmdoekNCQ05xRzhfZzBTckxGV0UyRzAtODNVel8tZjM4Zi1ILXBDTFJ6S1pnRk0wcUVfSkJD?oc=5",
+    "data": "21/11/2026",
+    "fonte": "G1",
+    "risco_pontuacao": 0,
+    "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
+    "entidades": [],
+    "recomendacao": "Revisão manual necessária"
+  },
+  {
     "titulo": "Diretor jurídico aponta queda de 77% nos processos trabalhistas da Portos do Paraná",
     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOWVFaUpDejBITHZLZHJ4UzBLN3U4SU5kR0YtMk02QUk0NS1TT1p6S2l6a3c3RkRWempJZHNTbEE0bGlNMU92Q0M4MUlucEtRMWNwVXJZOWNfWmx5b2Zaa21uUldTd0xYOGVXMmNULTk3ODVoU3NIZUdXLTNWSGxhOG9SaDFkbHZuYU11cm54LTJCVG5wUzZVNHRXY2FQY0U5cy1JZklnVkw3Umg3emRtVm5aaTYzR3BHLUMyVVJYVy1ZTGNzYnQyTEFfTkxkR0NJSXJ0OGxBcGFmQQ?oc=5",
     "data": "29/10/2026",
@@ -890,10 +880,10 @@
     "recomendacao": "Revisão manual necessária"
   },
   {
-    "titulo": "Navio 'Besnard' é rebocado a estaleiro e será atração turística no Valongo, define APS",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObWNVdGxuQ2V1eXctSk1kUmFTLW5VLVRWQjRmeEZSbC0tYURuU1Zta0VlamV0VUxnUjVPMUp3TmF5UEVzUzBmcDJSZi0xWm5IQWEydlRUajVHalNjZXBXQ2pxTzBSSUxmd2hrUGdIWlhHaV9pQXN0MGc0T3FhTGZ6Vjl2LXZCSGFydjdvR2NpR1g4WHREYnVXSHNsdDY2ZXljaUpMMTBlVlJjVGg1d3hEM3ZwOW5GdG9LRk9lNlNEV25wdDR6SUNyUWtWd0VCUXBoUDRUWWF5bnpmQk9uMUE?oc=5",
-    "data": "23/10/2026",
-    "fonte": "Portos e Navios",
+    "titulo": "USNS Wally Schirra conclui reparos no estaleiro indiano de Kattupalli",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdGt4SmJzc2l3TFZQZk5OZkJHSTY1NmI0S1RjOHBFMlI2ZTZMbjFzYnA2c2tRelRiTGlmb0U2Q1hnTUhIVHp2NmY5QzdiMTNYYVkwQ2xBVzJsa1dYUVlhand0cjB2MkJRVThiQm5PYmhhR3F0Sk1EWldfU2s2U0pncEFTM3Q3ajZTcXo2ZzFDd2ljcDZEZUQyRy1fME5NSFpaU3VLajZVWDRuOWVjVkhBcjVOdExvSmc?oc=5",
+    "data": "07/12/2026",
+    "fonte": "Data Portuaria",
     "risco_pontuacao": 0,
     "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
     "entidades": [],
@@ -1010,20 +1000,20 @@
     "recomendacao": "Revisão manual necessária"
   },
   {
-    "titulo": "AMP informa incêndio em navio-tanque M/T ORIS a caminho de Izmail, Ucrânia",
-    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSWNnemd3N2dtczI2X1RSZVlkdmhBZlB4U3JDSFZ4N0I1eUNNUmxXZENzbmdlTnFkallhNkxxSGJiT3JBb0FoYUdGQy1VZjNVTnNvZkNuLWxxaWZpeU9QcXljQ0JwUUxNYjQ5Q3AxTkdhMEFVc0xNOGRFNmttSFlpUHJuaXVOcUd1S2V4WGY5VVQ3Mm1ncktqeURTX2hhSzRWY2IwLTBCZndKWjQ3Y0c0Wm9NWlJTSEpfMng4bzRWdWxyUzhiaGc?oc=5",
-    "data": "19/12/2026",
-    "fonte": "Data Portuaria",
+    "titulo": "Retomada operação de resgate da avioneta e dos corpos dos três portugueses na Galiza",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVUd2WW4wZTZhNmZlSW9DZ19ZUTZtQVVuV1RpV0tiWHlXdGd2bmF0LU5UcnhOVEJTd2VUWC0wS3dSQlZHZ3lTbkJ3eElnZ0M2aVRsdFI2QkxPaVZwYXRDS3o1NFBrbmVoSUI4SmNTbzJTMEFEU01RNjNkSElPWDR5eUJSNUoxSEhlZENKQnp5UExXZVZYMVFWclA1U0FHSW5nRlFUNmZQWFVCbk9fUmhqX0pKUkJoRUVwUmRlQ3ItZmRsWUx2WjdZ?oc=5",
+    "data": "14/12/2026",
+    "fonte": "Plataforma Media",
     "risco_pontuacao": 0,
     "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
     "entidades": [],
     "recomendacao": "Revisão manual necessária"
   },
   {
-    "titulo": "Retomada operação de resgate da avioneta e dos corpos dos três portugueses na Galiza",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVUd2WW4wZTZhNmZlSW9DZ19ZUTZtQVVuV1RpV0tiWHlXdGd2bmF0LU5UcnhOVEJTd2VUWC0wS3dSQlZHZ3lTbkJ3eElnZ0M2aVRsdFI2QkxPaVZwYXRDS3o1NFBrbmVoSUI4SmNTbzJTMEFEU01RNjNkSElPWDR5eUJSNUoxSEhlZENKQnp5UExXZVZYMVFWclA1U0FHSW5nRlFUNmZQWFVCbk9fUmhqX0pKUkJoRUVwUmRlQ3ItZmRsWUx2WjdZ?oc=5",
-    "data": "14/12/2026",
-    "fonte": "Plataforma Media",
+    "titulo": "AMP informa incêndio em navio-tanque M/T ORIS a caminho de Izmail, Ucrânia",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSWNnemd3N2dtczI2X1RSZVlkdmhBZlB4U3JDSFZ4N0I1eUNNUmxXZENzbmdlTnFkallhNkxxSGJiT3JBb0FoYUdGQy1VZjNVTnNvZkNuLWxxaWZpeU9QcXljQ0JwUUxNYjQ5Q3AxTkdhMEFVc0xNOGRFNmttSFlpUHJuaXVOcUd1S2V4WGY5VVQ3Mm1ncktqeURTX2hhSzRWY2IwLTBCZndKWjQ3Y0c0Wm9NWlJTSEpfMng4bzRWdWxyUzhiaGc?oc=5",
+    "data": "19/12/2026",
+    "fonte": "Data Portuaria",
     "risco_pontuacao": 0,
     "analise_ia": "Falha no processamento: \n  No API_KEY or ADC found. Please either:\n    - S",
     "entidades": [],
